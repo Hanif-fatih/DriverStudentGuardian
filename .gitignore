@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Qt
+*.qmlc
+*.jsc
+
+# Temporary files
+*.tmp
+*.temp
+
+# Media generated during testing (optional)
+*.avi
+*.mp4
+
+# OpenCV temporary outputs (optional)
+*.png
+*.jpg
+*.jpeg
+
+# Alarm cache
+*.wav~
+
+# Environment variables
+.env
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Desktop.ini
